@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculator App</title>
+    <link rel="stylesheet" href="calculatorApp.css" type="text/css">
+    <link rel="stylesheet" href="calculatorAppMob.css" type="text/css" media="screen and (max-width: 600px)">
+
+    
+</head>
+<body>
+    <div class="overallContainer">
+        <div class="titleAndCalculatorWrapper">
+            <div class="titleContainer">
+                <h1>Calculator App</h1>
+            </div>
+            <div class="calculatorWrapper">
+                <div class="resultContainer">
+                    <input type="text" id="valueDisplay" placeholder="0" disabled>
+                </div>
+
+                <div class="numbersWithSymbolsContainer">
+
+                    <div class="sectionBeforeOne">
+                        <button id="num%" onclick="clearNum()">CE</button>
+                        
+                        <button id="numc" onclick="clearNum()">C</button>
+                        <button id="delete" onclick="deleteByOne();">Del</button>
+                        <button id="division" onclick="operator('/');">/</button>
+                    </div>
+
+                    <div class="sectionOne">
+                        <button id="num" onclick="showNum(7);">7</button>
+                        <button id="num8" onclick="showNum(8);">8</button>
+                        <button id="num9" onclick="showNum(9);">9</button>
+                        <button id="multiplication" onclick="operator('*')">*</button>
+                       
+                    </div>
+
+                    <div class="sectionTwo"> 
+                        <button id="num4" onclick="showNum(4);">4</button>
+                        <button id="num5" onclick="showNum(5);">5</button>
+                        <button id="num6" onclick="showNum(6);">6</button>
+                        <button id="subraction" onclick="operator('-')">-</button>
+                        
+                    </div>
+                    
+                    <div class="sectionThree">
+                        <button onclick="showNum(1);">1</button>
+                        <button onclick="showNum(2);">2</button>
+                        <button onclick="showNum(3);">3</button>
+                        <button id="addition" onclick="operator('+')">+</button>
+                        
+                    </div>
+
+                    <div class="sectionFour">
+                        <button id="decimal" onclick="showNum('.')">.</button>
+                        <button onclick="showNum(0);">0</button>
+                        <button id="numPlusMinus" onclick="operator('00')">00</button>
+                        <button id="equal" onclick="answer();">=</button>
+                        
+                    </div>
+                </div>
+            </div>
+
+            <footer>
+                <p> &copy; 2024 - Designed & Developed by <span>Pomzzytrustdev</span></p>
+            </footer>
+        </div>    
+    </div>
+
+    <script src="calculatorApp.js"></script>
+</body>
+</html>

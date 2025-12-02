@@ -1,0 +1,166 @@
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+.overallContainer {
+    width: 100%;
+    height: 100vh;
+    background-color: aliceblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.titleAndCalculatorWrapper {
+    width: 30%;          
+
+}
+
+.titleContainer {
+    width:100%;
+    text-align: center;
+    margin-bottom: 30px;
+   
+}
+
+.titleContainer h1 {
+    width: 100%;
+    font-size: 50px;
+    
+   
+}
+
+.calculatorWrapper {
+    width:100%;
+    background-color: #e5e5e5;
+    padding: 20px;
+    box-shadow: 1px 2px 5px #888;
+    border-radius: 20px;
+    
+    
+}
+
+.resultContainer input{
+    width: 100%;
+    height: 80px;
+    font-size: 48px;
+    background-color: #fff;
+    padding: 20px;
+    border: 1px solid #888;
+    border-radius: 10px;
+    outline: none;
+    margin-top: 30px;
+    text-align: right;
+}
+
+.resultContainer input::placeholder {
+    color: #000;
+}
+
+.resultContainer input:disabled {
+    color: #000;
+}
+
+.numbersWithSymbolsContainer {
+    width: 100%;
+    margin-top: 20px;
+    display: flex;
+    flex-wrap: wrap;
+
+}
+
+.sectionBeforeOne {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.sectionBeforeOne button {
+    width: 24%;
+    height: 60px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    cursor: pointer;
+    
+}
+
+.sectionOne {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.sectionOne button {
+    width: 24%;
+    height: 60px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    cursor: pointer;
+    
+}
+
+.sectionTwo {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.sectionTwo button {
+    width: 24%;
+    height: 60px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    cursor: pointer;
+}
+
+.sectionThree {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.sectionThree button {
+    width: 24%;
+    height: 60px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    cursor: pointer;
+}
+
+.sectionFour {
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 7px;
+}
+
+.sectionFour button {
+    width: 24%;
+    height: 60px;
+    font-size: 18px;
+    border-radius: 5px;
+    border: 1px solid #888;
+    cursor: pointer;
+}
+
+footer {
+    font-size: 15px;
+    text-align: center;
+    margin-top: 20px;
+    
+}
+
+footer span {
+    color: #ff7000;
+}
